@@ -1,0 +1,6 @@
+.vscode/
+*.log
+*.tmp
+bin/
+node_modules/
+.DS_Store
